@@ -1,3 +1,8 @@
+## 0.1.1
+
+- Shortened the package description in `pubspec.yaml` to fit the pub.dev
+  limit of 180 characters. No code changes.
+
 ## 0.1.0
 
 - Initial release.

@@ -52,7 +52,7 @@ both bold and italic.
 
 ```yaml
 dependencies:
-  tbytes_html_to_delta: ^0.1.0
+  tbytes_html_to_delta: ^0.1.1
 ```
 
 ```dart
