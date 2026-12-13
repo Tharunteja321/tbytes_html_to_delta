@@ -1,0 +1,28 @@
+name: tbytes_html_to_delta
+description: >
+  Convert HTML to Quill Delta in pure Dart. Turns paragraphs, headings, lists,
+  links, colours, tables, images, mentions and more into Delta operations you
+  can load into flutter_quill or any Quill editor. No Flutter dependency.
+version: 0.1.0
+homepage: https://github.com/Tharunteja321/tbytes_html_to_delta
+repository: https://github.com/Tharunteja321/tbytes_html_to_delta
+issue_tracker: https://github.com/Tharunteja321/tbytes_html_to_delta/issues
+
+topics:
+  - html
+  - quill
+  - delta
+  - rich-text
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  # Parses the HTML string into a DOM tree that the converter walks.
+  html: ^0.15.4
+  # Deep equality for attribute maps and `firstWhereOrNull`.
+  collection: ^1.17.0
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.24.0
